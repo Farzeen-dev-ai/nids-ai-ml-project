@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+data/raw/
+data/raw_json/
+data/nids_full.db
+PROJECT_NOTES.md
+*.pdf
+*.tex
+.agents
+logs/
+models/*.joblib
+reference/
+PROJECT_NOTES.md
+NIDS_PRD_v2.pdf
+*.zip
